@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about NBH International FZ LLC, a UAE-based auto spare parts and accessories sourcing company.">
+    <title>About Us | NBH International FZ LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/nbh-logo-mark.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("nbh-theme") === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          var lang = localStorage.getItem("nbh-lang");
+          if (lang) document.documentElement.lang = lang;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body data-page-title="title.about">
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <span data-i18n="topbar.about">NBH International FZ LLC | Auto spare parts sourcing and supply</span>
+          <div class="topbar__links">
+            <a href="tel:+97165282501">+971 6528 2501</a>
+            <a href="mailto:info@nbhinternational.com">info@nbhinternational.com</a>
+            <div class="topbar__prefs">
+              <button class="pref-btn" type="button" id="themeToggle" data-i18n-aria="theme.toggle" aria-pressed="false">
+                <svg class="icon pref-btn__sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+                <svg class="icon pref-btn__moon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+              </button>
+              <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" class="lang-switch__btn is-active" data-lang="en">EN</button>
+                <button type="button" class="lang-switch__btn" data-lang="fr">FR</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="NBH International home">
+          <img class="brand__logo brand__logo--full" src="assets/nbh-logo-full.png" alt="NBH International FZ LLC">
+          <img class="brand__logo brand__logo--mark" src="assets/nbh-logo-mark.png" alt="NBH International FZ LLC">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="navMenu">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="index.html#products" data-i18n="nav.products">Products</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown__toggle" type="button" data-i18n="nav.helpCenter">Help Center</button>
+            <div class="nav-dropdown__menu">
+              <a href="faq.html" data-i18n="nav.faq">F.A.Q.</a>
+              <a href="contact.html#quote" data-i18n="nav.sendRequest">Send Request</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="about-hero">
+        <div class="container about-hero__inner">
+          <a class="about-hero__logo" href="index.html" aria-label="NBH International home">
+            <img src="assets/nbh-logo-full.png" alt="NBH International FZ LLC logo">
+          </a>
+          <span class="eyebrow" data-i18n="about.hero.eyebrow">About NBH International</span>
+          <h1 data-i18n="about.hero.title">Reliable auto spare parts sourcing from the UAE to global buyers.</h1>
+          <p data-i18n="about.hero.text">NBH International FZ LLC supports workshops, traders, fleets, and export customers with genuine spare parts for Japanese, European, American, Korean, luxury, truck, and 4x4 vehicles.</p>
+          <div class="about-hero__actions">
+            <a class="button button--primary" href="contact.html#quote" data-i18n="btn.requestPartsQuote">Request Parts Quote</a>
+            <a class="button button--ghost" href="catalog.html" data-i18n="btn.exploreCatalogs">Explore Catalogs</a>
+          </div>
+          <div class="company-proof" aria-label="Company highlights">
+            <div><strong>OEM</strong><span data-i18n="about.proof.oem">Number matching support</span></div>
+            <div><strong>UAE</strong><span data-i18n="about.proof.uae">Export-focused sourcing</span></div>
+            <div><strong data-i18n="supply.eyebrow">Global</strong><span data-i18n="about.proof.global">Delivery coordination</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-story">
+        <div class="container about-story__grid">
+          <div class="section__heading">
+            <span class="eyebrow" data-i18n="about.story.eyebrow">Who We Are</span>
+            <h2 data-i18n="about.story.title">Built for accurate inquiries, fast sourcing, and dependable supply.</h2>
+            <p data-i18n="about.story.lead">Our workflow is designed around the details that matter in spare parts trading: VIN, chassis number, OEM part number, model year, brand, quantity, and delivery country.</p>
+          </div>
+          <div class="about-story__panel">
+            <p data-i18n="about.story.p1">NBH International works as a sourcing partner for customers who need the right parts identified and supplied with clear availability, pricing, and delivery guidance. We help customers compare genuine and OEM options so they can choose the best fit for urgency and quality requirements.</p>
+            <p data-i18n="about.story.p2">From passenger cars to trucks, motorcycles, and 4x4 accessories, the company website is structured to make brand selection and inquiry submission simple for buyers across different markets.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft">
+        <div class="container">
+          <div class="section__heading">
+            <span class="eyebrow" data-i18n="about.handle.eyebrow">What We Handle</span>
+            <h2 data-i18n="about.handle.title">Parts supply coverage for major vehicle families.</h2>
+          </div>
+          <div class="detail-grid">
+            <article class="detail-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 7.2 7.5h9.6L19 12"></path><path d="M4.5 12h15v5h-15z"></path><circle cx="7.5" cy="17" r="1.4"></circle><circle cx="16.5" cy="17" r="1.4"></circle></svg>
+              <strong data-i18n="about.handle.passenger">Passenger Vehicles</strong>
+              <p data-i18n="about.handle.passengerText">Japanese, European, American, Korean, luxury, and performance car spare parts.</p>
+            </article>
+            <article class="detail-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h10v9h-10zM13.5 9.5h3.4l3.6 3.6v2.4h-7z"></path><circle cx="7" cy="18" r="1.7"></circle><circle cx="17" cy="18" r="1.7"></circle></svg>
+              <strong data-i18n="about.handle.trucks">Trucks and Fleets</strong>
+              <p data-i18n="about.handle.trucksText">Heavy-duty vehicle parts, fleet maintenance requirements, and export orders.</p>
+            </article>
+            <article class="detail-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5a5 5 0 0 0 6 6L10 22 2 14 12.5 3.5a5 5 0 0 0 2 2Z"></path></svg>
+              <strong data-i18n="about.handle.accessories">Accessories and Body Parts</strong>
+              <p data-i18n="about.handle.accessoriesText">Lighting, service items, body kits, wheels, off-road accessories, and common catalog items.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__heading">
+            <span class="eyebrow" data-i18n="about.standards.eyebrow">Our Standards</span>
+            <h2 data-i18n="about.standards.title">Clear information before every quote.</h2>
+          </div>
+          <div class="values-grid">
+            <article class="value-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 19 6v5.2c0 4.4-2.8 7.8-7 9.3-4.2-1.5-7-4.9-7-9.3V6z"></path><path d="m8.5 12 2.1 2.1 4.9-5"></path></svg>
+              <strong data-i18n="about.standards.fitment">Correct Fitment</strong>
+              <p data-i18n="about.standards.fitmentText">Requests are checked against vehicle details and part numbers wherever possible.</p>
+            </article>
+            <article class="value-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M3.8 12h16.4M12 3.5c2.1 2.3 3.1 5.1 3.1 8.5s-1 6.2-3.1 8.5M12 3.5C9.9 5.8 8.9 8.6 8.9 12s1 6.2 3.1 8.5"></path></svg>
+              <strong data-i18n="about.standards.sourcing">Global Sourcing</strong>
+              <p data-i18n="about.standards.sourcingText">Support for local UAE supply and export-focused customer requirements.</p>
+            </article>
+            <article class="value-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.8 5.5 13H12l-1 8.2L18.5 11H12z"></path></svg>
+              <strong data-i18n="about.standards.response">Fast Response</strong>
+              <p data-i18n="about.standards.responseText">Complete inquiries help the sales team reply with availability and options faster.</p>
+            </article>
+            <article class="value-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5h15v10h-9l-4.5 4v-4H4.5z"></path></svg>
+              <strong data-i18n="about.standards.support">Customer Support</strong>
+              <p data-i18n="about.standards.supportText">Communication by email, phone, or WhatsApp for parts requests and follow-up.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" data-render-footer></footer>
+
+    <script src="i18n.js"></script>
+    <script src="countries.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

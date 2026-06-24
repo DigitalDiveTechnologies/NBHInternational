@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Find Model | NBH International FZ LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/nbh-logo-mark.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("nbh-theme") === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          var lang = localStorage.getItem("nbh-lang");
+          if (lang) document.documentElement.lang = lang;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body data-page-title="title.catalog">
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <span>NBH International model lookup</span>
+          <div class="topbar__links">
+            <a href="tel:+97165282501">+971 6528 2501</a>
+            <a href="mailto:info@nbhinternational.com">info@nbhinternational.com</a>
+            <div class="topbar__prefs">
+              <button class="pref-btn" type="button" id="themeToggle" data-i18n-aria="theme.toggle" aria-pressed="false">
+                <svg class="icon pref-btn__sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+                <svg class="icon pref-btn__moon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+              </button>
+              <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" class="lang-switch__btn is-active" data-lang="en">EN</button>
+                <button type="button" class="lang-switch__btn" data-lang="fr">FR</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="NBH International home">
+          <img class="brand__logo brand__logo--full" src="assets/nbh-logo-full.png" alt="NBH International FZ LLC">
+          <img class="brand__logo brand__logo--mark" src="assets/nbh-logo-mark.png" alt="NBH International FZ LLC">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="navMenu">
+                    <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="index.html#products" data-i18n="nav.products">Products</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown__toggle" type="button" data-i18n="nav.helpCenter">Help Center</button>
+            <div class="nav-dropdown__menu">
+              <a href="faq.html" data-i18n="nav.faq">F.A.Q.</a>
+              <a href="contact.html#quote" data-i18n="nav.sendRequest">Send Request</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="model-lookup-page">
+      <section class="container model-lookup" aria-label="Find vehicle model">
+        <div class="model-lookup__panel">
+          <h1>Find the model by VIN</h1>
+          <p>Vehicle VIN is the most reliable identifier. If you are looking for a vehicle, enter VIN or FRAME.</p>
+          <form class="vin-lookup-form">
+            <label>
+              <span>VIN or FRAME</span>
+              <input type="search" name="vin" placeholder="VIN or FRAME">
+            </label>
+            <button type="submit">Find</button>
+          </form>
+          <small>Example VIN: XWBANZNE3JH035743, Frame KZN185-9023353</small>
+          <article class="lookup-brand-card" id="lookupBrandCard">
+            <strong>Brand</strong>
+            <span>Selected catalog</span>
+          </article>
+        </div>
+
+        <div class="model-lookup__divider"><span>or</span></div>
+
+        <div class="model-lookup__panel">
+          <h2>By parameters</h2>
+          <p>If you do not know the VIN, fill in the parameters below.</p>
+          <form class="parameter-form">
+            <label>
+              <strong>Brand</strong>
+              <span class="parameter-select" id="lookupBrand">Brand <em>selected</em></span>
+            </label>
+            <label>
+              <strong>Model</strong>
+              <select name="model">
+                <option value="">Model</option>
+                <option>Body parts</option>
+                <option>Lights</option>
+                <option>Service parts</option>
+                <option>Accessories</option>
+              </select>
+            </label>
+            <a class="button button--primary" id="lookupQuoteLink" href="contact.html#quote">Continue Request</a>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" data-render-footer></footer>
+
+    <script src="i18n.js"></script>
+    <script src="countries.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

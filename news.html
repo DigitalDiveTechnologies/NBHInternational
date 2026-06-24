@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Latest NBH International FZ LLC spare parts news and new arrival updates.">
+    <title>Latest News | NBH International FZ LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/nbh-logo-mark.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("nbh-theme") === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          var lang = localStorage.getItem("nbh-lang");
+          if (lang) document.documentElement.lang = lang;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body data-page-title="title.news">
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <span>Global auto spare parts sourcing and supply</span>
+          <div class="topbar__links">
+            <a href="tel:+97165282501">+971 6528 2501</a>
+            <a href="mailto:info@nbhinternational.com">info@nbhinternational.com</a>
+            <div class="topbar__prefs">
+              <button class="pref-btn" type="button" id="themeToggle" data-i18n-aria="theme.toggle" aria-pressed="false">
+                <svg class="icon pref-btn__sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+                <svg class="icon pref-btn__moon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+              </button>
+              <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" class="lang-switch__btn is-active" data-lang="en">EN</button>
+                <button type="button" class="lang-switch__btn" data-lang="fr">FR</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="NBH International home">
+          <img class="brand__logo brand__logo--full" src="assets/nbh-logo-full.png" alt="NBH International FZ LLC">
+          <img class="brand__logo brand__logo--mark" src="assets/nbh-logo-mark.png" alt="NBH International FZ LLC">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="navMenu">
+                    <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="index.html#news" data-i18n="nav.latestNews">Latest News</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown__toggle" type="button" data-i18n="nav.helpCenter">Help Center</button>
+            <div class="nav-dropdown__menu">
+              <a href="faq.html" data-i18n="nav.faq">F.A.Q.</a>
+              <a href="contact.html#quote" data-i18n="nav.sendRequest">Send Request</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Latest News</span>
+          <h1>New arrivals and product updates</h1>
+          <p>Follow the latest spare parts arrivals from NBH International FZ LLC and send an inquiry for availability.</p>
+        </div>
+      </section>
+
+      <section class="section news-detail-section">
+        <div class="container news-detail-list">
+          <article class="news-detail-card" id="toyota-steering">
+            <div>
+              <span class="news-card__date">10.06.2026</span>
+              <h2>New! Steering for Toyota Hilux and Land Cruiser Pick-Up!</h2>
+              <p>New steering parts are available for Toyota Hilux and Land Cruiser Pick-Up applications. Share your VIN or chassis number with the sales team to confirm fitment and availability.</p>
+              <a class="button button--primary" href="contact.html#quote">Request This Part</a>
+            </div>
+            <img src="assets/Blog images/ChatGPT Image Jun 16, 2026, 09_09_16 PM.png" alt="Toyota Hilux and Land Cruiser steering product update">
+          </article>
+
+          <article class="news-detail-card" id="mercedes-fender">
+            <div>
+              <span class="news-card__date">09.06.2026</span>
+              <h2>New! Mercedes GLC-Class X254 / C254 Front Fender for 2023 and newer models!</h2>
+              <p>Front fender options are available for Mercedes GLC-Class X254 / C254 models from 2023 onward. Send vehicle details and side requirement for a quick quote.</p>
+              <a class="button button--primary" href="contact.html#quote">Request This Part</a>
+            </div>
+            <img src="assets/Blog images/ChatGPT Image Jun 16, 2026, 09_09_21 PM.png" alt="Mercedes GLC front fender product update">
+          </article>
+
+          <article class="news-detail-card" id="audi-grille">
+            <div>
+              <span class="news-card__date">08.06.2026</span>
+              <h2>New! Audi A3 Radiator Grille for 2017 to 2019 models!</h2>
+              <p>Audi A3 radiator grille parts are available for 2017 to 2019 model years. Contact NBH with the vehicle year and trim for matching support.</p>
+              <a class="button button--primary" href="contact.html#quote">Request This Part</a>
+            </div>
+            <img src="assets/Blog images/ChatGPT Image Jun 16, 2026, 09_09_28 PM.png" alt="Audi A3 radiator grille product update">
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" data-render-footer></footer>
+
+    <script src="i18n.js"></script>
+    <script src="countries.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Frequently asked questions for NBH International FZ LLC spare parts inquiries, OEM matching, and delivery support.">
+    <title>F.A.Q. | NBH International FZ LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/nbh-logo-mark.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("nbh-theme") === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          var lang = localStorage.getItem("nbh-lang");
+          if (lang) document.documentElement.lang = lang;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body data-page-title="title.faq">
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <span data-i18n="topbar.faq">NBH International help center</span>
+          <div class="topbar__links">
+            <a href="tel:+97165282501">+971 6528 2501</a>
+            <a href="mailto:info@nbhinternational.com">info@nbhinternational.com</a>
+            <div class="topbar__prefs">
+              <button class="pref-btn" type="button" id="themeToggle" data-i18n-aria="theme.toggle" aria-pressed="false">
+                <svg class="icon pref-btn__sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+                <svg class="icon pref-btn__moon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+              </button>
+              <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" class="lang-switch__btn is-active" data-lang="en">EN</button>
+                <button type="button" class="lang-switch__btn" data-lang="fr">FR</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="NBH International home">
+          <img class="brand__logo brand__logo--full" src="assets/nbh-logo-full.png" alt="NBH International FZ LLC">
+          <img class="brand__logo brand__logo--mark" src="assets/nbh-logo-mark.png" alt="NBH International FZ LLC">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="navMenu">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="index.html#products" data-i18n="nav.products">Products</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown__toggle" type="button" data-i18n="nav.helpCenter">Help Center</button>
+            <div class="nav-dropdown__menu">
+              <a href="faq.html" data-i18n="nav.faq">F.A.Q.</a>
+              <a href="contact.html#quote" data-i18n="nav.sendRequest">Send Request</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section__heading">
+            <span class="eyebrow" data-i18n="faq.eyebrow">F.A.Q.</span>
+            <h2 data-i18n="faq.title">Common questions before sending a request.</h2>
+            <p data-i18n="faq.text">Complete vehicle and part details help the team confirm fitment, availability, pricing, and delivery options faster.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary data-i18n="faq.q1">What details should I send for a spare parts quote?</summary>
+              <p data-i18n="faq.a1">Please share the vehicle brand, model, year, VIN or chassis number, OEM part number if available, quantity, photos of the part, and delivery country.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq.q2">Can NBH help if I do not know the OEM part number?</summary>
+              <p data-i18n="faq.a2">Yes. Send the VIN or chassis number, model details, and part photos. The team can use those details to help identify the correct part.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq.q3">Do you supply genuine and OEM parts?</summary>
+              <p data-i18n="faq.a3">NBH can support genuine and OEM options depending on availability, urgency, and customer requirements.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq.q4">Which vehicle categories do you support?</summary>
+              <p data-i18n="faq.a4">We support Japanese, European, American, Korean, luxury, 4x4, truck, motorcycle, service, body, lighting, and accessory part inquiries.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq.q5">Can you help with export or delivery outside the UAE?</summary>
+              <p data-i18n="faq.a5">Yes. Share your delivery country and quantity so the team can review sourcing and delivery coordination options.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq.q6">Where do I send a request?</summary>
+              <p data-i18n="faq.a6">Use the Help Center dropdown and choose Send Request, or open the Contact page and complete the inquiry form.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" data-render-footer></footer>
+
+    <script src="i18n.js"></script>
+    <script src="countries.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact NBH International FZ LLC for auto spare parts, accessories, OEM number matching, and export inquiries.">
+    <title>Contact Us | NBH International FZ LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/nbh-logo-mark.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("nbh-theme") === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          var lang = localStorage.getItem("nbh-lang");
+          if (lang) document.documentElement.lang = lang;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body data-page-title="title.contact">
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <span data-i18n="topbar.contact">Contact NBH International FZ LLC</span>
+          <div class="topbar__links">
+            <a href="tel:+97165282501">+971 6528 2501</a>
+            <a href="mailto:info@nbhinternational.com">info@nbhinternational.com</a>
+            <div class="topbar__prefs">
+              <button class="pref-btn" type="button" id="themeToggle" data-i18n-aria="theme.toggle" aria-pressed="false">
+                <svg class="icon pref-btn__sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+                <svg class="icon pref-btn__moon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+              </button>
+              <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" class="lang-switch__btn is-active" data-lang="en">EN</button>
+                <button type="button" class="lang-switch__btn" data-lang="fr">FR</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="NBH International home">
+          <img class="brand__logo brand__logo--full" src="assets/nbh-logo-full.png" alt="NBH International FZ LLC">
+          <img class="brand__logo brand__logo--mark" src="assets/nbh-logo-mark.png" alt="NBH International FZ LLC">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="navMenu">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="index.html#products" data-i18n="nav.products">Products</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown__toggle" type="button" data-i18n="nav.helpCenter">Help Center</button>
+            <div class="nav-dropdown__menu">
+              <a href="faq.html" data-i18n="nav.faq">F.A.Q.</a>
+              <a href="contact.html#quote" data-i18n="nav.sendRequest">Send Request</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="company-hero">
+        <div class="container company-hero__grid">
+          <div>
+            <span class="eyebrow" data-i18n="contact.hero.eyebrow">Contact Us</span>
+            <h1 data-i18n="contact.hero.title">Send your spare parts inquiry to NBH International.</h1>
+            <p data-i18n="contact.hero.text">Share the vehicle brand, model year, VIN or chassis number, OEM part number, quantity, and delivery country. Complete details help us prepare a faster and more accurate response.</p>
+            <div class="company-hero__actions">
+              <a class="button button--primary" href="#quote" data-i18n="btn.prepareInquiry">Prepare Inquiry</a>
+              <a class="button button--ghost" href="catalog.html" data-i18n="btn.selectCatalog">Select Catalog</a>
+            </div>
+            <div class="company-proof" aria-label="Contact highlights">
+              <div><strong>24/7</strong><span data-i18n="contact.proof.collection">Inquiry collection</span></div>
+              <div><strong>OEM</strong><span data-i18n="about.proof.oem">Number matching support</span></div>
+              <div><strong data-i18n="contact.proof.export">Export</strong><span data-i18n="about.proof.global">Delivery coordination</span></div>
+            </div>
+          </div>
+
+          <aside class="company-logo-card" aria-label="NBH International contact profile">
+            <img src="assets/nbh-logo-full.png" alt="NBH International FZ LLC logo">
+            <div class="company-logo-card__meta">
+              <span><strong data-i18n="contact.email">Email</strong> info@nbhinternational.com</span>
+              <span><strong data-i18n="contact.phone">Phone</strong> <span data-contact-phones-inline></span></span>
+              <span><strong data-i18n="contact.location">Location</strong> <span data-i18n="contact.address">FDRK4307, Compass Building, Al Shohada Road, AL Hamra Industrial Zone-FZ, Ras Al Khaimah, United Arab Emirates</span></span>
+              <span><strong data-i18n="contact.support">Support</strong> <span data-i18n="contact.supportText">Genuine parts inquiries</span></span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-layout">
+          <div class="contact-info-panel">
+            <span class="eyebrow" data-i18n="contact.reach.eyebrow">Reach Our Team</span>
+            <h2 data-i18n="contact.reach.title">Use the channel that works best for your request.</h2>
+            <p data-i18n="contact.reach.text">For the fastest response, include photos of the part, VIN plate, OEM number, and the delivery destination. Our team can review availability for genuine and OEM options.</p>
+            <div class="contact-methods">
+              <article class="contact-method">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16v11H4z"></path><path d="m4.5 7 7.5 6 7.5-6"></path></svg>
+                <strong data-i18n="contact.email">Email</strong>
+                <a href="mailto:info@nbhinternational.com">info@nbhinternational.com</a>
+              </article>
+              <article class="contact-method">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.4 4.5 9.2 8c.3.6.2 1.2-.3 1.7l-1 1c1.1 2.1 2.8 3.8 5 5l1-1c.5-.5 1.2-.6 1.7-.3l3.5 1.8c.7.3 1 1 .8 1.8l-.5 2.1c-.2.7-.8 1.2-1.6 1.2C9.5 21.3 2.7 14.5 2.7 6.2c0-.8.5-1.4 1.2-1.6L6 4.1c.7-.2 1.4.1 1.8.8Z"></path></svg>
+                <strong data-i18n="contact.phone">Phone / WhatsApp</strong>
+                <span data-contact-phones></span>
+              </article>
+              <article class="contact-method">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>
+                <strong data-i18n="contact.location">Location</strong>
+                <span data-i18n="contact.address">FDRK4307, Compass Building, Al Shohada Road, AL Hamra Industrial Zone-FZ, Ras Al Khaimah, United Arab Emirates</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="contact-form-card" id="quote">
+            <form class="quote-form" id="quoteForm">
+              <div class="form-row">
+                <label>
+                  <span data-i18n="form.name">Name</span>
+                  <input name="name" type="text" placeholder="Your name" required>
+                </label>
+                <label>
+                  <span data-i18n="form.phone">Phone / WhatsApp</span>
+                  <input name="phone" type="tel" placeholder="+971 ..." required>
+                </label>
+              </div>
+              <label>
+                <span data-i18n="form.email">Email</span>
+                <input name="email" type="email" placeholder="name@example.com" required>
+              </label>
+              <label>
+                <span data-i18n="form.country">Country</span>
+                <select name="country" required data-country-select></select>
+              </label>
+              <div class="form-row">
+                <label>
+                  <span data-i18n="form.brand">Car Brand</span>
+                  <input name="brand" type="text" placeholder="Toyota, BMW, Mercedes...">
+                </label>
+                <label>
+                  <span data-i18n="form.model">Model / Year</span>
+                  <input name="model" type="text" placeholder="Land Cruiser 2022">
+                </label>
+              </div>
+              <label>
+                <span data-i18n="form.vin">VIN / Chassis Number</span>
+                <input name="vin" type="text" placeholder="Optional but recommended">
+              </label>
+              <div class="form-row">
+                <label>
+                  <span data-i18n="form.partType">Part Type</span>
+                  <select name="partType">
+                    <option>Mechanical part</option>
+                    <option>Body part</option>
+                    <option>Lighting</option>
+                    <option>Service item</option>
+                    <option>Accessory</option>
+                    <option>Truck part</option>
+                  </select>
+                </label>
+                <label>
+                  <span data-i18n="form.preference">Supply Preference</span>
+                  <select name="preference">
+                    <option>Best available option</option>
+                    <option>Genuine / OEM</option>
+                    <option>Bulk / export order</option>
+                  </select>
+                </label>
+              </div>
+              <label>
+                <span data-i18n="form.part">Part / OEM Number</span>
+                <input name="part" type="text" placeholder="Brake disc, headlight, filter, OEM number..." required>
+              </label>
+              <label>
+                <span data-i18n="form.message">Requirement Details</span>
+                <textarea name="message" rows="5" placeholder="Quantity, delivery country, urgency, part photos..."></textarea>
+              </label>
+              <button class="button button--primary" type="submit" data-i18n="btn.sendInquiry">Send Inquiry</button>
+              <p class="form-note" id="formNote" role="status" aria-live="polite" data-i18n="form.note">Your request will be sent securely to the NBH International sales team.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft">
+        <div class="container">
+          <div class="section__heading">
+            <span class="eyebrow" data-i18n="contact.before.eyebrow">Before You Send</span>
+            <h2 data-i18n="contact.before.title">Details that help us quote correctly.</h2>
+          </div>
+          <div class="detail-grid">
+            <article class="detail-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v14M7 5v14M11 5v14M14 5v14M19 5v14"></path></svg>
+              <strong data-i18n="contact.before.oem">OEM Number</strong>
+              <p data-i18n="contact.before.oemText">Add the part number if available to reduce matching time and avoid fitment mistakes.</p>
+            </article>
+            <article class="detail-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 7.2 7.5h9.6L19 12"></path><path d="M4.5 12h15v5h-15z"></path><circle cx="7.5" cy="17" r="1.4"></circle><circle cx="16.5" cy="17" r="1.4"></circle></svg>
+              <strong data-i18n="contact.before.vehicle">Vehicle Details</strong>
+              <p data-i18n="contact.before.vehicleText">Share brand, model, year, engine, VIN or chassis number, and market specification.</p>
+            </article>
+            <article class="detail-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M3.8 12h16.4M12 3.5c2.1 2.3 3.1 5.1 3.1 8.5s-1 6.2-3.1 8.5M12 3.5C9.9 5.8 8.9 8.6 8.9 12s1 6.2 3.1 8.5"></path></svg>
+              <strong data-i18n="contact.before.delivery">Delivery Country</strong>
+              <p data-i18n="contact.before.deliveryText">Mention the destination and quantity so export and shipping options can be reviewed.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" data-render-footer></footer>
+
+    <script src="i18n.js"></script>
+    <script src="countries.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

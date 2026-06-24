@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Category Catalog | NBH International FZ LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/nbh-logo-mark.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("nbh-theme") === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          var lang = localStorage.getItem("nbh-lang");
+          if (lang) document.documentElement.lang = lang;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body data-page-title="title.category">
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <span>NBH International spare parts catalog</span>
+          <div class="topbar__links">
+            <a href="tel:+97165282501">+971 6528 2501</a>
+            <a href="mailto:info@nbhinternational.com">info@nbhinternational.com</a>
+            <div class="topbar__prefs">
+              <button class="pref-btn" type="button" id="themeToggle" data-i18n-aria="theme.toggle" aria-pressed="false">
+                <svg class="icon pref-btn__sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+                <svg class="icon pref-btn__moon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+              </button>
+              <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" class="lang-switch__btn is-active" data-lang="en">EN</button>
+                <button type="button" class="lang-switch__btn" data-lang="fr">FR</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="NBH International home">
+          <img class="brand__logo brand__logo--full" src="assets/nbh-logo-full.png" alt="NBH International FZ LLC">
+          <img class="brand__logo brand__logo--mark" src="assets/nbh-logo-mark.png" alt="NBH International FZ LLC">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="navMenu">
+                    <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="index.html#products" data-i18n="nav.products">Products</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown__toggle" type="button" data-i18n="nav.helpCenter">Help Center</button>
+            <div class="nav-dropdown__menu">
+              <a href="faq.html" data-i18n="nav.faq">F.A.Q.</a>
+              <a href="contact.html#quote" data-i18n="nav.sendRequest">Send Request</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="category-page">
+      <div class="container">
+        <nav class="category-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Main</a>
+          <span>Product catalogs</span>
+          <strong id="categoryCrumb">Category</strong>
+        </nav>
+
+        <div class="category-layout">
+          <aside class="category-sidebar" aria-label="Category brands">
+            <a href="catalog.html">All catalogs</a>
+            <div id="categorySidebar"></div>
+          </aside>
+
+          <section class="category-content" aria-labelledby="categoryTitle">
+            <div class="category-content__head">
+              <div>
+                <h1 id="categoryTitle">Product category</h1>
+                <p id="categoryIntro">Select a brand or catalog family and send your request to NBH International.</p>
+              </div>
+              <a class="category-quote" href="#categoryRequest" id="categoryQuoteButton">Request Quote</a>
+            </div>
+            <div class="category-logo-grid" id="categoryGrid"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <div class="request-modal" id="categoryRequestModal" aria-hidden="true">
+      <div class="request-modal__backdrop" data-request-close></div>
+      <section class="request-modal__panel" role="dialog" aria-modal="true" aria-labelledby="requestModalTitle">
+        <button class="request-modal__close" type="button" aria-label="Close request form" data-request-close>×</button>
+        <div class="request-modal__intro">
+          <span>NBH Parts Inquiry</span>
+          <h2 id="requestModalTitle">Request selected catalog parts</h2>
+          <p id="requestModalText">Share your contact details and the parts you need. Our team will review and prepare a response.</p>
+        </div>
+
+        <form class="request-modal__form" id="categoryRequestForm">
+          <input type="hidden" name="brand" id="requestBrand">
+          <div class="form-row">
+            <label>
+              Name
+              <input name="name" type="text" placeholder="Your full name" required>
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" placeholder="name@example.com" required>
+            </label>
+          </div>
+          <label>
+            Phone / WhatsApp
+            <input name="phone" type="tel" placeholder="+971 ..." required>
+          </label>
+          <label>
+            <span data-i18n="form.country">Country</span>
+            <select name="country" required data-country-select></select>
+          </label>
+          <div class="form-row">
+            <label>
+              Part Type
+              <select name="partType" required>
+                <option value="">Select part type</option>
+                <option>Body part</option>
+                <option>Lighting</option>
+                <option>Mechanical part</option>
+                <option>Service item</option>
+                <option>Accessory</option>
+              </select>
+            </label>
+            <label>
+              Urgency
+              <select name="urgency" required>
+                <option value="">Select urgency</option>
+                <option>Standard inquiry</option>
+                <option>Urgent quotation</option>
+                <option>Bulk / export order</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Supply Preference
+            <select name="preference">
+              <option>Genuine / OEM</option>
+              <option>Best available option</option>
+            </select>
+          </label>
+          <label>
+            Parts Details
+            <textarea name="details" rows="5" placeholder="Part name, OEM number, quantity, model/year..." required></textarea>
+          </label>
+          <button class="button button--primary" type="submit">Send Request</button>
+          <div class="request-modal__success" id="categoryRequestSuccess" role="status" aria-live="polite" hidden>
+            <strong>Request sent successfully.</strong>
+            <p id="categoryRequestSummary"></p>
+            <button class="button button--ghost" type="button" data-request-close>Close</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <footer class="footer" data-render-footer></footer>
+
+    <script src="i18n.js"></script>
+    <script src="countries.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

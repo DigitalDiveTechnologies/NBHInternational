@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="NBH International FZ LLC supplies genuine auto spare parts for Japanese, European, American, Korean, luxury, and 4x4 vehicles.">
+    <title>NBH International FZ LLC | Auto Spare Parts & Accessories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/nbh-logo-mark.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("nbh-theme") === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          var lang = localStorage.getItem("nbh-lang");
+          if (lang) document.documentElement.lang = lang;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body data-page-title="title.home">
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-phone" viewBox="0 0 24 24">
+        <path d="M7.4 4.5 9.2 8c.3.6.2 1.2-.3 1.7l-1 1c1.1 2.1 2.8 3.8 5 5l1-1c.5-.5 1.2-.6 1.7-.3l3.5 1.8c.7.3 1 1 .8 1.8l-.5 2.1c-.2.7-.8 1.2-1.6 1.2C9.5 21.3 2.7 14.5 2.7 6.2c0-.8.5-1.4 1.2-1.6L6 4.1c.7-.2 1.4.1 1.8.8Z"></path>
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <path d="M4 6.5h16v11H4z"></path>
+        <path d="m4.5 7 7.5 6 7.5-6"></path>
+      </symbol>
+      <symbol id="icon-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8.5"></circle>
+        <path d="M3.8 12h16.4M12 3.5c2.1 2.3 3.1 5.1 3.1 8.5s-1 6.2-3.1 8.5M12 3.5C9.9 5.8 8.9 8.6 8.9 12s1 6.2 3.1 8.5"></path>
+      </symbol>
+      <symbol id="icon-menu-grid" viewBox="0 0 24 24">
+        <path d="M4 5h16M4 12h16M4 19h16"></path>
+      </symbol>
+      <symbol id="icon-cart" viewBox="0 0 24 24">
+        <path d="M3.5 4.5h2l2.1 10.2h9.8l2-6.8H7"></path>
+        <circle cx="9" cy="19" r="1.4"></circle>
+        <circle cx="17" cy="19" r="1.4"></circle>
+      </symbol>
+      <symbol id="icon-headset" viewBox="0 0 24 24">
+        <path d="M4 13v-1a8 8 0 0 1 16 0v1"></path>
+        <path d="M5 13h3v5H5a2 2 0 0 1-2-2v-1a2 2 0 0 1 2-2Zm14 0h-3v5h3a2 2 0 0 0 2-2v-1a2 2 0 0 0-2-2Z"></path>
+        <path d="M16 18c-.5 1.2-1.8 2-4 2"></path>
+      </symbol>
+      <symbol id="icon-barcode" viewBox="0 0 24 24">
+        <path d="M4 5v14M7 5v14M11 5v14M14 5v14M19 5v14"></path>
+      </symbol>
+      <symbol id="icon-truck" viewBox="0 0 24 24">
+        <path d="M3.5 6.5h10v9h-10zM13.5 9.5h3.4l3.6 3.6v2.4h-7z"></path>
+        <circle cx="7" cy="18" r="1.7"></circle>
+        <circle cx="17" cy="18" r="1.7"></circle>
+      </symbol>
+      <symbol id="icon-car" viewBox="0 0 24 24">
+        <path d="M5 12 7.2 7.5h9.6L19 12"></path>
+        <path d="M4.5 12h15v5h-15z"></path>
+        <circle cx="7.5" cy="17" r="1.4"></circle>
+        <circle cx="16.5" cy="17" r="1.4"></circle>
+      </symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24">
+        <path d="M12 3.5 19 6v5.2c0 4.4-2.8 7.8-7 9.3-4.2-1.5-7-4.9-7-9.3V6z"></path>
+        <path d="m8.5 12 2.1 2.1 4.9-5"></path>
+      </symbol>
+      <symbol id="icon-bolt" viewBox="0 0 24 24">
+        <path d="M13 2.8 5.5 13H12l-1 8.2L18.5 11H12z"></path>
+      </symbol>
+      <symbol id="icon-wrench" viewBox="0 0 24 24">
+        <path d="M14.5 5.5a5 5 0 0 0 6 6L10 22 2 14 12.5 3.5a5 5 0 0 0 2 2Z"></path>
+      </symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24">
+        <path d="m12 3.5 2.4 5 5.4.8-3.9 3.8.9 5.4L12 16l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"></path>
+      </symbol>
+      <symbol id="icon-quote" viewBox="0 0 24 24">
+        <path d="M4.5 5.5h15v10h-9l-4.5 4v-4H4.5z"></path>
+      </symbol>
+      <symbol id="icon-location" viewBox="0 0 24 24">
+        <path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11Z"></path>
+        <circle cx="12" cy="10" r="2.4"></circle>
+      </symbol>
+      <symbol id="icon-spark" viewBox="0 0 24 24">
+        <path d="M12 3.5 14 10l6.5 2-6.5 2-2 6.5-2-6.5-6.5-2 6.5-2z"></path>
+      </symbol>
+      <symbol id="icon-facebook" viewBox="0 0 24 24">
+        <path d="M24 12.073c0-6.627-5.373-12-12-12S0 5.446 0 12.073c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+      </symbol>
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"></path>
+      </symbol>
+    </svg>
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <span class="with-icon"><svg class="icon"><use href="#icon-globe"></use></svg><span data-i18n="topbar.global">Global auto spare parts sourcing and supply</span></span>
+          <div class="topbar__links">
+            <a class="with-icon" href="tel:+97165282501"><svg class="icon"><use href="#icon-phone"></use></svg>+971 6528 2501</a>
+            <a class="with-icon" href="mailto:info@nbhinternational.com"><svg class="icon"><use href="#icon-mail"></use></svg>info@nbhinternational.com</a>
+            <div class="topbar__prefs">
+              <button class="pref-btn" type="button" id="themeToggle" data-i18n-aria="theme.toggle" aria-pressed="false">
+                <svg class="icon pref-btn__sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+                <svg class="icon pref-btn__moon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+              </button>
+              <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" class="lang-switch__btn is-active" data-lang="en">EN</button>
+                <button type="button" class="lang-switch__btn" data-lang="fr">FR</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="NBH International home">
+          <img class="brand__logo brand__logo--full" src="assets/nbh-logo-full.png" alt="NBH International FZ LLC">
+          <img class="brand__logo brand__logo--mark" src="assets/nbh-logo-mark.png" alt="NBH International FZ LLC">
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="#products" data-i18n="nav.products">Products</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown__toggle" type="button" data-i18n="nav.helpCenter">Help Center</button>
+            <div class="nav-dropdown__menu">
+              <a href="faq.html" data-i18n="nav.faq">F.A.Q.</a>
+              <a href="contact.html#quote" data-i18n="nav.sendRequest">Send Request</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero hero--catalog">
+        <div class="container">
+          <div class="catalog-searchbar">
+            <a class="catalog-button" href="catalog.html">
+              <svg class="icon" aria-hidden="true"><use href="#icon-menu-grid"></use></svg>
+              <span data-i18n="catalog.title">Catalogs</span>
+            </a>
+            <form class="search-card search-card--catalog" action="#products">
+              <input id="partsSearch" name="q" type="search" data-i18n-placeholder="catalog.searchPlaceholder" placeholder="Search by VIN, Partnumber or Part name...">
+              <label class="interchange-check">
+                <input type="checkbox" checked>
+                <span data-i18n="catalog.interchanges">Interchanges</span>
+              </label>
+              <button type="submit" data-i18n="btn.search" aria-label="Search">Search</button>
+            </form>
+            <a class="cart-pill" href="contact.html#quote" aria-label="Cart"><svg class="icon" aria-hidden="true"><use href="#icon-cart"></use></svg><span data-i18n="catalog.cart">Cart</span></a>
+          </div>
+
+          <h1 class="hero__title" data-i18n="hero.title">Largest database of Auto Spare Parts and Accessories</h1>
+        </div>
+
+        <div class="hero__banner banner-frame">
+          <div class="banner-slider" aria-label="NBH website banner references">
+            <img src="assets/banner-first-global-supply.png" alt="Global supply of auto spare parts and accessories banner" class="banner-slider__image is-active">
+            <img src="assets/banner-european.png" alt="European cars spare parts banner" class="banner-slider__image">
+            <img src="assets/banner-japanese.png" alt="Japanese cars spare parts banner" class="banner-slider__image">
+            <img src="assets/banner-global-supply.png" alt="Global supply banner" class="banner-slider__image">
+            <button class="banner-control banner-control--prev" type="button" aria-label="Previous banner">‹</button>
+            <button class="banner-control banner-control--next" type="button" aria-label="Next banner">›</button>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="hero__stats">
+            <div><span class="stat-icon"><svg class="icon"><use href="#icon-headset"></use></svg></span><strong>24/7</strong><span data-i18n="hero.support">Inquiry support</span></div>
+            <div><span class="stat-icon"><svg class="icon"><use href="#icon-barcode"></use></svg></span><strong>OEM</strong><span data-i18n="hero.matching">Part matching</span></div>
+            <div><span class="stat-icon"><svg class="icon"><use href="#icon-truck"></use></svg></span><strong data-i18n="supply.eyebrow">Global</strong><span data-i18n="hero.shipping">Shipping support</span></div>
+          </div>
+
+          <div class="visual-catalog" aria-label="Auto spare parts visual catalogs">
+            <a class="visual-tile visual-tile--japanese" href="category.html?type=japanese">
+              <div>
+                <h3>Japanese Body Parts & Lights</h3>
+                <span>Goods: 5794</span>
+          
+              </div>
+            </a>
+            <a class="visual-tile visual-tile--european" href="category.html?type=european">
+              <div>
+                <h3>European Body Parts & Lights</h3>
+                <span>Goods: 15622</span>
+                <p>BMW · MINI · Mercedes-Benz · Audi · Volkswagen · Porsche · Land Rover</p>
+              </div>
+            </a>
+            <a class="visual-tile visual-tile--american" href="category.html?type=american">
+              <div>
+                <h3>American Body Parts & Lights</h3>
+                <span>Goods: 985</span>
+                <p>Dodge · Ford · GM · Tesla · Chevrolet · Jeep</p>
+              </div>
+            </a>
+            <a class="visual-tile visual-tile--korean" href="category.html?type=korean">
+              <div>
+                <h3>Korean Body Parts & Lights</h3>
+                <span>Goods: 560</span>
+                <p>Hyundai · Kia · Genesis · SsangYong</p>
+              </div>
+            </a>
+            <a class="visual-tile visual-tile--luxury" href="category.html?type=luxury">
+              <div>
+                <h3>Luxury Body Parts & Lights</h3>
+                <span>Goods: 0</span>
+                <p>Lamborghini · Ferrari · Bentley · Rolls-Royce · Aston Martin</p>
+              </div>
+            </a>
+            <a class="visual-tile visual-tile--kits" href="category.html?type=kits">
+              <div>
+                <h3>Body Kits & Accessories</h3>
+                <span>Goods: 146</span>
+                <p>Startech · Brabus · Mansory · Lumma · Porsche accessories</p>
+              </div>
+            </a>
+            <a class="visual-tile visual-tile--offroad" href="category.html?type=offroad">
+              <div>
+                <h3>Off-Road 4x4 Parts & Accessories</h3>
+                <span>Goods: 23</span>
+                <p>ARB · TJM · Ironman · King · Old Man Emu</p>
+              </div>
+            </a>
+            <a class="visual-tile visual-tile--wheels" href="category.html?type=wheels">
+              <div>
+                <h3>Wheels</h3>
+                <span>Goods: 101013</span>
+                <p>Alloy wheels · tyres · trims · service accessories</p>
+              </div>
+            </a>
+            <a class="visual-tile visual-tile--truck" href="category.html?type=truck">
+              <div>
+                <h3>Truck Parts</h3>
+                <span>PDF Catalogue</span>
+                <p>Commercial vehicle sourcing and export supply</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-tools">
+        <div class="container quick-tools__grid">
+          <a href="contact.html#quote"><span><svg class="icon"><use href="#icon-barcode"></use></svg></span>Find by chassis number</a>
+          <a href="catalog.html"><span><svg class="icon"><use href="#icon-wrench"></use></svg></span>Search OEM catalogs</a>
+          <a href="#brands"><span><svg class="icon"><use href="#icon-car"></use></svg></span>Browse by brand</a>
+          <a href="#products"><span><svg class="icon"><use href="#icon-spark"></use></svg></span>Latest arrivals</a>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="brands">
+        <div class="container">
+          <div class="section__heading">
+            <span class="eyebrow" data-i18n="brands.eyebrow">Parts Catalogs</span>
+            <h2 data-i18n="brands.title">Quick catalog selection</h2>
+            <p data-i18n="brands.text">Switch between OEM, truck, motorcycle, Catcar, and common catalogs before sending your part request.</p>
+          </div>
+          <div class="catalog-browser" aria-label="Parts catalog browser">
+            <div class="catalog-tabs" role="tablist" aria-label="Catalog types">
+              <button class="is-active" type="button" role="tab" aria-selected="true" data-catalog-tab="oem">OEM catalogs</button>
+              <button type="button" role="tab" aria-selected="false" data-catalog-tab="truck">Truck Parts</button>
+              <button type="button" role="tab" aria-selected="false" data-catalog-tab="moto">MotoCatalogs</button>
+              <button type="button" role="tab" aria-selected="false" data-catalog-tab="catcar">Catcar Catalogs</button>
+              <button type="button" role="tab" aria-selected="false" data-catalog-tab="common">Common catalogs</button>
+            </div>
+
+            <div class="catalog-panel is-active" data-catalog-panel="oem">
+              <div class="catalog-letters" aria-label="Brand initials">
+                <span>A</span><span>B</span><span>C</span><span>D</span><span>F</span><span>G</span><span>H</span><span>I</span><span>J</span><span>K</span><span>L</span><span>M</span><span>N</span><span>O</span><span>P</span><span>R</span><span>S</span><span>T</span><span>V</span>
+              </div>
+
+              <div class="oem-brand-grid">
+              <a href="contact.html#quote"><img src="assets/logos/acura.png" alt="Acura logo" loading="lazy">Acura</a>
+              <a href="contact.html#quote"><img src="assets/logos/alfa-romeo.png" alt="Alfa Romeo logo" loading="lazy">Alfa Romeo</a>
+              <a href="contact.html#quote"><img src="assets/logos/audi.png" alt="Audi logo" loading="lazy">Audi</a>
+              <a href="contact.html#quote"><img src="assets/logos/bentley.png" alt="Bentley logo" loading="lazy">Bentley</a>
+              <a href="contact.html#quote"><img src="assets/logos/bmw.png" alt="BMW logo" loading="lazy">BMW</a>
+              <a href="contact.html#quote"><img src="assets/logos/bmw.png" alt="BMW Moto logo" loading="lazy">BMW Moto</a>
+              <a href="contact.html#quote"><img src="assets/logos/cadillac.png" alt="Cadillac logo" loading="lazy">Cadillac</a>
+              <a href="contact.html#quote"><img src="assets/logos/changan.png" alt="Changan logo" loading="lazy">Changan</a>
+              <a href="contact.html#quote"><img src="assets/logos/chery.png" alt="Chery logo" loading="lazy">Chery</a>
+              <a href="contact.html#quote"><img src="assets/logos/chevrolet.png" alt="Chevrolet logo" loading="lazy">Chevrolet</a>
+              <a href="contact.html#quote"><img src="assets/logos/chrysler.png" alt="Chrysler logo" loading="lazy">Chrysler</a>
+              <a href="contact.html#quote"><img src="assets/logos/citroen.png" alt="Citroen logo" loading="lazy">Citroen</a>
+              <a href="contact.html#quote"><img src="assets/logos/dacia.png" alt="Dacia logo" loading="lazy">Dacia</a>
+              <a href="contact.html#quote"><img src="assets/logos/daewoo.png" alt="Daewoo logo" loading="lazy">Daewoo</a>
+              <a href="contact.html#quote"><img src="assets/logos/daf.png" alt="Daf logo" loading="lazy">Daf</a>
+              <a href="contact.html#quote"><img src="assets/logos/dodge.png" alt="Dodge logo" loading="lazy">Dodge</a>
+              <a href="contact.html#quote"><img src="assets/logos/doosan.svg" alt="Doosan logo" loading="lazy">Doosan</a>
+              <a href="contact.html#quote"><img src="assets/logos/fiat.png" alt="Fiat logo" loading="lazy">Fiat</a>
+              <a href="contact.html#quote"><img src="assets/logos/ford.png" alt="Ford logo" loading="lazy">Ford</a>
+              <a href="contact.html#quote"><img src="assets/logos/geely.png" alt="Geely logo" loading="lazy">Geely</a>
+              <a href="contact.html#quote"><img src="assets/logos/gmc.png" alt="GMC logo" loading="lazy">GMC</a>
+              <a href="contact.html#quote"><img src="assets/logos/haval.png" alt="Haval logo" loading="lazy">Haval</a>
+              <a href="contact.html#quote"><img src="assets/logos/hino.png" alt="Hino Heavy logo" loading="lazy">Hino Heavy</a>
+              <a href="contact.html#quote"><img src="assets/logos/hino.png" alt="Hino Light logo" loading="lazy">Hino Light</a>
+              <a href="contact.html#quote"><img src="assets/logos/honda.png" alt="Honda logo" loading="lazy">Honda</a>
+              <a href="contact.html#quote"><img src="assets/logos/hummer.png" alt="Hummer logo" loading="lazy">Hummer</a>
+              <a href="contact.html#quote"><img src="assets/logos/hyundai.png" alt="Hyundai logo" loading="lazy">Hyundai</a>
+              <a href="contact.html#quote"><img src="assets/logos/hyundai.png" alt="Hyundai Korea logo" loading="lazy">Hyundai Korea</a>
+              <a href="contact.html#quote"><img src="assets/logos/infiniti.png" alt="Infiniti logo" loading="lazy">Infiniti</a>
+              <a href="contact.html#quote"><img src="assets/logos/isuzu.png" alt="Isuzu logo" loading="lazy">Isuzu</a>
+              <a href="contact.html#quote"><img src="assets/logos/iveco.png" alt="Iveco logo" loading="lazy">Iveco</a>
+              <a href="contact.html#quote"><img src="assets/logos/jaguar.png" alt="Jaguar logo" loading="lazy">Jaguar</a>
+              <a href="contact.html#quote"><img src="assets/logos/jcb.svg" alt="JCB logo" loading="lazy">JCB</a>
+              <a href="contact.html#quote"><img src="assets/logos/jeep.png" alt="Jeep logo" loading="lazy">Jeep</a>
+              <a href="contact.html#quote"><img src="assets/logos/kia.png" alt="Kia logo" loading="lazy">Kia</a>
+              <a href="contact.html#quote"><img src="assets/logos/kia.png" alt="Kia Korea logo" loading="lazy">Kia Korea</a>
+              <a href="contact.html#quote"><img src="assets/logos/lada.png" alt="Lada logo" loading="lazy">Lada</a>
+              <a href="contact.html#quote"><img src="assets/logos/land-rover.png" alt="Land Rover logo" loading="lazy">Land Rover</a>
+              <a href="contact.html#quote"><img src="assets/logos/lexus.png" alt="Lexus logo" loading="lazy">Lexus</a>
+              <a href="contact.html#quote"><img src="assets/logos/li-auto.png" alt="Lixiang logo" loading="lazy">Lixiang</a>
+              <a href="contact.html#quote"><img src="assets/logos/man.png" alt="Man logo" loading="lazy">Man</a>
+              <a href="contact.html#quote"><img src="assets/logos/mazda.png" alt="Mazda logo" loading="lazy">Mazda</a>
+              <a href="contact.html#quote"><img src="assets/logos/mercedes-benz.png" alt="Mercedes logo" loading="lazy">Mercedes</a>
+              <a href="contact.html#quote"><img src="assets/logos/mg.png" alt="MG Rover logo" loading="lazy">MG Rover</a>
+              <a href="contact.html#quote"><img src="assets/logos/mini.png" alt="Mini logo" loading="lazy">Mini</a>
+              <a href="contact.html#quote"><img src="assets/logos/mitsubishi.png" alt="Mitsubishi logo" loading="lazy">Mitsubishi</a>
+              <a href="contact.html#quote"><img src="assets/logos/nissan.png" alt="Nissan logo" loading="lazy">Nissan</a>
+              <a href="contact.html#quote"><img src="assets/logos/nissan.png" alt="Nissan Spain logo" loading="lazy">Nissan Spain</a>
+              <a href="contact.html#quote"><img src="assets/logos/omoda.png" alt="Omoda logo" loading="lazy">Omoda</a>
+              <a href="contact.html#quote"><img src="assets/logos/opel.png" alt="Opel logo" loading="lazy">Opel</a>
+              <a href="contact.html#quote"><img src="assets/logos/peugeot.png" alt="Peugeot logo" loading="lazy">Peugeot</a>
+              <a href="contact.html#quote"><img src="assets/logos/plymouth.png" alt="Plymouth logo" loading="lazy">Plymouth</a>
+              <a href="contact.html#quote"><img src="assets/logos/pontiac.png" alt="Pontiac logo" loading="lazy">Pontiac</a>
+              <a href="contact.html#quote"><img src="assets/logos/porsche.png" alt="Porsche logo" loading="lazy">Porsche</a>
+              <a href="contact.html#quote"><img src="assets/logos/renault.png" alt="Renault logo" loading="lazy">Renault</a>
+              <a href="contact.html#quote"><img src="assets/logos/renault.png" alt="RenaultTruck logo" loading="lazy">RenaultTruck</a>
+              <a href="contact.html#quote"><img src="assets/logos/rolls-royce.png" alt="Rolls-Royce logo" loading="lazy">Rolls-Royce</a>
+              <a href="contact.html#quote"><img src="assets/logos/saab.png" alt="Saab logo" loading="lazy">Saab</a>
+              <a href="contact.html#quote"><img src="assets/logos/scania.png" alt="Scania logo" loading="lazy">Scania</a>
+              <a href="contact.html#quote"><img src="assets/logos/seat.png" alt="Seat logo" loading="lazy">Seat</a>
+              <a href="contact.html#quote"><img src="assets/logos/skoda.png" alt="Skoda logo" loading="lazy">Skoda</a>
+              <a href="contact.html#quote"><img src="assets/logos/smart.png" alt="Smart logo" loading="lazy">Smart</a>
+              <a href="contact.html#quote"><img src="assets/logos/ssangyong.png" alt="SsangYong logo" loading="lazy">SsangYong</a>
+              <a href="contact.html#quote"><img src="assets/logos/subaru.png" alt="Subaru logo" loading="lazy">Subaru</a>
+              <a href="contact.html#quote"><img src="assets/logos/suzuki.png" alt="Suzuki logo" loading="lazy">Suzuki</a>
+              <a href="contact.html#quote"><img src="assets/logos/tank.svg" alt="Tank logo" loading="lazy">Tank</a>
+              <a href="contact.html#quote"><img src="assets/logos/toyota.png" alt="Toyota logo" loading="lazy">Toyota</a>
+              <a href="contact.html#quote"><img src="assets/logos/uaz.png" alt="UAZ logo" loading="lazy">UAZ</a>
+              <a href="contact.html#quote"><img src="assets/logos/vauxhall.png" alt="Vauxhall logo" loading="lazy">Vauxhall</a>
+              <a href="contact.html#quote"><img src="assets/logos/volvo.png" alt="Volvo logo" loading="lazy">Volvo</a>
+              <a href="contact.html#quote"><img src="assets/logos/volvo.png" alt="Volvo Trucks logo" loading="lazy">Volvo Trucks</a>
+                <a href="contact.html#quote"><img src="assets/logos/volkswagen.png" alt="VW logo" loading="lazy">VW</a>
+              </div>
+            </div>
+
+            <div class="catalog-panel" data-catalog-panel="truck">
+              <div class="catalog-link-index">
+                <div><strong>D</strong><a href="contact.html#quote">DAF</a><a href="contact.html#quote">Dodge</a></div>
+                <div><strong>F</strong><a href="contact.html#quote">Ford</a><strong>G</strong><a href="contact.html#quote">GMC</a></div>
+                <div><strong>H</strong><a href="contact.html#quote">Hino Heavy</a><a href="contact.html#quote">Hino Light</a><a href="contact.html#quote">Hummer</a><a href="contact.html#quote">Hyundai</a><a href="contact.html#quote">Hyundai Korea</a></div>
+                <div><strong>I</strong><a href="contact.html#quote">Isuzu</a><a href="contact.html#quote">Iveco</a><strong>K</strong><a href="contact.html#quote">Kia</a><a href="contact.html#quote">Kia Korea</a></div>
+                <div><strong>M</strong><a href="contact.html#quote">Man</a><a href="contact.html#quote">Mercedes</a><a href="contact.html#quote">Mitsubishi</a><strong>R</strong><a href="contact.html#quote">RenaultTruck</a></div>
+                <div><strong>S</strong><a href="contact.html#quote">Scania</a><strong>V</strong><a href="contact.html#quote">Volvo Trucks</a></div>
+              </div>
+            </div>
+
+            <div class="catalog-panel" data-catalog-panel="moto">
+              <div class="moto-catalog-grid">
+                <a href="contact.html#quote"><img src="assets/logos/moto-can-am.png" alt="Can-Am logo" loading="lazy"></a>
+                <a href="contact.html#quote"><img src="assets/logos/moto-honda.png" alt="Honda motorcycle logo" loading="lazy"></a>
+                <a href="contact.html#quote"><img src="assets/logos/moto-husaberg.png" alt="Husaberg logo" loading="lazy"></a>
+                <a href="contact.html#quote"><img src="assets/logos/moto-kawasaki.png" alt="Kawasaki logo" loading="lazy"></a>
+                <a href="contact.html#quote"><img src="assets/logos/moto-kymco.png" alt="KYMCO logo" loading="lazy"></a>
+                <a href="contact.html#quote"><span>Outboard engine</span></a>
+                <a href="contact.html#quote"><img src="assets/logos/moto-polaris.png" alt="Polaris logo" loading="lazy"></a>
+                <a href="contact.html#quote"><span>Power boats</span></a>
+                <a href="contact.html#quote"><img src="assets/logos/moto-suzuki.png" alt="Suzuki motorcycle logo" loading="lazy"></a>
+                <a href="contact.html#quote"><img src="assets/logos/moto-victory.png" alt="Victory logo" loading="lazy"></a>
+                <a href="contact.html#quote"><img src="assets/logos/moto-yamaha.png" alt="Yamaha logo" loading="lazy"></a>
+              </div>
+            </div>
+
+            <div class="catalog-panel" data-catalog-panel="catcar">
+              <div class="catalog-link-index catalog-link-index--wide">
+                <div><strong>A</strong><a href="contact.html#quote">Audi</a><strong>B</strong><a href="contact.html#quote">BMW</a><strong>C</strong><a href="contact.html#quote">Cadillac</a><a href="contact.html#quote">Chevrolet</a><a href="contact.html#quote">Chrysler</a><a href="contact.html#quote">Citroen</a><strong>D</strong><a href="contact.html#quote">Daewoo</a><a href="contact.html#quote">Dodge</a></div>
+                <div><strong>F</strong><a href="contact.html#quote">Fiat</a><a href="contact.html#quote">Ford</a><strong>G</strong><a href="contact.html#quote">Geely</a><a href="contact.html#quote">Great Wall</a><strong>H</strong><a href="contact.html#quote">Honda</a><a href="contact.html#quote">Hummer</a><a href="contact.html#quote">Hyundai</a><strong>I</strong><a href="contact.html#quote">Infiniti</a><a href="contact.html#quote">Isuzu</a></div>
+                <div><strong>J</strong><a href="contact.html#quote">Jaguar</a><a href="contact.html#quote">Jeep</a><strong>K</strong><a href="contact.html#quote">Kia</a><strong>L</strong><a href="contact.html#quote">Lada</a><a href="contact.html#quote">Lancia</a><a href="contact.html#quote">Land Rover</a><a href="contact.html#quote">Lexus</a><a href="contact.html#quote">Lincoln</a></div>
+                <div><strong>M</strong><a href="contact.html#quote">Man</a><a href="contact.html#quote">Mazda</a><a href="contact.html#quote">Mercedes</a><a href="contact.html#quote">Mini</a><a href="contact.html#quote">Mitsubishi</a><strong>N</strong><a href="contact.html#quote">Nissan</a><strong>O</strong><a href="contact.html#quote">Opel</a><strong>P</strong><a href="contact.html#quote">Peugeot</a><a href="contact.html#quote">Porsche</a></div>
+                <div><strong>R</strong><a href="contact.html#quote">Renault</a><a href="contact.html#quote">Rover</a><strong>S</strong><a href="contact.html#quote">Skoda</a><a href="contact.html#quote">Ssangyong</a><a href="contact.html#quote">Subaru</a><a href="contact.html#quote">Suzuki</a><strong>T</strong><a href="contact.html#quote">Toyota</a><strong>V</strong><a href="contact.html#quote">Volvo</a><a href="contact.html#quote">VW</a></div>
+              </div>
+            </div>
+
+            <div class="catalog-panel" data-catalog-panel="common">
+              <div class="common-catalogs">
+                <p><strong>Haven't you found the make of your car in the OEM catalogs?</strong><br>Try search in common catalogs:</p>
+                <div class="common-catalogs__grid">
+                  <a href="contact.html#quote"><span>M</span>Catcar Moto parts - motorcycle parts catalogs</a>
+                  <a href="contact.html#quote"><span>C</span>Catcar - car parts catalogs</a>
+                  <a href="contact.html#quote"><span>US</span>US after-market car parts catalogs</a>
+                  <a href="contact.html#quote"><span>OEM</span>US OEM car parts catalogs</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split-section" id="supply">
+        <div class="container split-section__grid">
+          <div>
+            <span class="eyebrow" data-i18n="supply.eyebrow">Global Supply</span>
+            <h2 data-i18n="supply.title">Reliable sourcing, shipping and delivery worldwide.</h2>
+            <p data-i18n="supply.text">NBH International supports buyers with genuine parts, OEM number matching, and export-focused spare parts supply.</p>
+            <div class="service-list">
+              <div>
+                <span class="service-list__icon"><svg class="icon"><use href="#icon-shield"></use></svg></span>
+                <strong>Genuine Parts</strong>
+                <span>Genuine and OEM parts matched to your vehicle and requirements.</span>
+              </div>
+              <div>
+                <span class="service-list__icon"><svg class="icon"><use href="#icon-globe"></use></svg></span>
+                <strong>Global Supply</strong>
+                <span>Export-ready sourcing for workshops, traders, and fleet owners.</span>
+              </div>
+              <div>
+                <span class="service-list__icon"><svg class="icon"><use href="#icon-bolt"></use></svg></span>
+                <strong>Fast Delivery</strong>
+                <span>Quote-based fulfillment with logistics support for urgent orders.</span>
+              </div>
+            </div>
+          </div>
+          <div class="supply-card">
+            <img src="assets/banner-first-global-supply.png" alt="NBH global supply logistics banner">
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="products">
+        <div class="container">
+          <div class="section__heading">
+            <span class="eyebrow" data-i18n="products.eyebrow">Sample Catalog</span>
+            <h2 data-i18n="products.title">Popular spare parts and accessories</h2>
+            <p data-i18n="products.text">These sample listings show how the catalog can look before adding the full product database.</p>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+        </div>
+      </section>
+
+      <section class="section latest-news" id="news">
+        <div class="container">
+          <div class="section__heading">
+            <span class="eyebrow" data-i18n="news.eyebrow">Latest News</span>
+            <h2 data-i18n="news.title">New arrivals and product updates</h2>
+          </div>
+          <div class="news-grid">
+            <a class="news-card" href="news.html#toyota-steering">
+              <span class="news-card__date">10.06.2026</span>
+              <strong>New!<br>Steering for Toyota Hilux and Land Cruiser Pick-Up!</strong>
+              <img src="assets/Blog images/ChatGPT Image Jun 16, 2026, 09_09_16 PM.png" alt="Toyota Hilux and Land Cruiser steering product update" loading="lazy">
+            </a>
+            <a class="news-card" href="news.html#mercedes-fender">
+              <span class="news-card__date">09.06.2026</span>
+              <strong>New!<br>Mercedes GLC-Class X254 / C254 Front Fender for 2023 and newer models!</strong>
+              <img src="assets/Blog images/ChatGPT Image Jun 16, 2026, 09_09_21 PM.png" alt="Mercedes GLC front fender product update" loading="lazy">
+            </a>
+            <a class="news-card" href="news.html#audi-grille">
+              <span class="news-card__date">08.06.2026</span>
+              <strong>New!<br>Audi A3 Radiator Grille for 2017 to 2019 models!</strong>
+              <img src="assets/Blog images/ChatGPT Image Jun 16, 2026, 09_09_28 PM.png" alt="Audi A3 radiator grille product update" loading="lazy">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section quote-section" id="quote">
+        <div class="container quote-section__grid">
+          <div>
+            <span class="eyebrow" data-i18n="quote.eyebrow">Request Quote</span>
+            <h2 data-i18n="quote.title">Send your parts requirement to NBH.</h2>
+            <p data-i18n="quote.text">Share part details, vehicle information, OEM number or VIN/chassis number. The sales team can confirm availability and pricing.</p>
+            <div class="quote-card">
+              <span class="quote-card__icon"><svg class="icon"><use href="#icon-quote"></use></svg></span>
+              <strong data-i18n="quote.tipTitle">For faster response include:</strong>
+              <span data-i18n="quote.tipText">Car make, model, year, engine, VIN/chassis number, part photos, quantity, delivery country.</span>
+            </div>
+          </div>
+
+          <form class="quote-form" id="quoteForm">
+            <div class="form-row">
+              <label>
+                <span data-i18n="form.name">Name</span>
+                <input name="name" type="text" placeholder="Your name" required>
+              </label>
+              <label>
+                <span data-i18n="form.phone">Phone / WhatsApp</span>
+                <input name="phone" type="tel" placeholder="+971 ..." required>
+              </label>
+            </div>
+            <label>
+              <span data-i18n="form.email">Email</span>
+              <input name="email" type="email" placeholder="name@example.com" required>
+            </label>
+            <label>
+              <span data-i18n="form.country">Country</span>
+              <select name="country" required data-country-select></select>
+            </label>
+            <div class="form-row">
+              <label>
+                <span data-i18n="form.brand">Car Brand</span>
+                <input name="brand" type="text" placeholder="Toyota, BMW, Mercedes...">
+              </label>
+              <label>
+                <span data-i18n="form.model">Model / Year</span>
+                <input name="model" type="text" placeholder="Land Cruiser 2022">
+              </label>
+            </div>
+            <label>
+              <span data-i18n="form.part">Part / OEM Number</span>
+              <input name="part" type="text" placeholder="Brake disc, headlight, filter, OEM number..." required>
+            </label>
+            <label>
+              <span data-i18n="form.message">Requirement Details</span>
+              <textarea name="message" rows="5" placeholder="Quantity, delivery location, urgency, part photos..."></textarea>
+            </label>
+            <button class="button button--primary" type="submit" data-i18n="btn.sendInquiry">Send Inquiry</button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite" data-i18n="form.note">Your request will be sent securely to the NBH International sales team.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" data-render-footer></footer>
+
+    <script src="i18n.js"></script>
+    <script src="countries.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
